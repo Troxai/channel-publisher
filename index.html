@@ -1,4 +1,9 @@
 <!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Channel Publisher</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222;background:#fff}</style>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222;background:#fff}a.b{display:inline-block;background:#fe2c55;color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none}</style>
 <h1>Channel Publisher</h1><p>An internal tool that uploads videos produced by our own media channels to our own TikTok accounts.</p>
+<p><a class="b" id="login" href="#">Continue with TikTok</a></p>
 <p><a href="terms.html">Terms of Service</a> · <a href="privacy.html">Privacy Policy</a></p>
+<script>
+const K='sbawcznqd1sv95cn3j',R=location.origin+'/channel-publisher/callback.html';
+document.getElementById('login').href='https://www.tiktok.com/v2/auth/authorize/?client_key='+K+'&scope=user.info.basic,video.upload,video.publish&response_type=code&redirect_uri='+encodeURIComponent(R)+'&state='+Math.random().toString(36).slice(2);
+</script>
